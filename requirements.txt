@@ -1,0 +1,6 @@
+# Packages the app needs. Streamlit Community Cloud installs only this file.
+# Versions are pinned exactly (NFR-DEP-06). Requires Python 3.11+.
+# Streamlit must be 1.46 or later for top navigation and theme fonts (doc 02 §10).
+streamlit==1.68.0
+supabase==2.34.1
+python-dotenv==1.2.4

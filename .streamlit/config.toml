@@ -1,0 +1,20 @@
+# Streamlit settings (safe to commit — no secrets here).
+# Colors are the tokens in docs/requirements/02-ui-ux-requirements.md section 3.2.
+
+[theme]
+base = "light"
+backgroundColor = "#FBF7F0"           # color.bg.page — light cream
+secondaryBackgroundColor = "#F3EADD"  # color.bg.subtle — sidebar, section bands
+primaryColor = "#2E6F40"              # leaf green — primary buttons, toggles, links (team choice; doc 02 suggested chocolate #4A2C1A)
+textColor = "#2B1D14"                 # color.text
+
+[client]
+# Never show tracebacks to users (NFR-SEC-20).
+showErrorDetails = false
+
+[browser]
+# No usage statistics sent to Streamlit (NFR-PRIV-06: no tracking).
+gatherUsageStats = false
+
+[server]
+runOnSave = true
